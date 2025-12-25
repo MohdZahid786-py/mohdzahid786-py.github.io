@@ -1,131 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<title>Colorful Portfolio</title>
+    <meta charset="UTF-8">
+    <title>Mohd Zahid | Portfolio</title>
 
-<style>
-/* ===== CSS ===== */
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
- 
-}
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+            color: #333;
+        }
 
-header {
-  background: linear-gradient(to right, #ff512f, #dd2476);
-  color: yellowgreen;
-  padding: 30px;
-  text-align: center;
-}
+        header {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
 
-.profile-pic {
-  width: 70px;
-  height: 90px;
-  border-radius: 30%;
-  
-  object-fit:cover;
-  margin-top: 7px;
-}
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 5px;
+        }
 
-section {
-  background:white;
-  margin: 20px;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-}
+        h2 {
+            color: #1e3c72;
+        }
 
-h2 {
-  color: yellowgreen;
-}
+        .skills span {
+            background: #3498db;
+            color: white;
+            padding: 8px 12px;
+            margin: 5px;
+            display: inline-block;
+            border-radius: 4px;
+        }
 
-.tech-box {
-  background:whitesmoke;
-  padding: 15px;
-  margin-bottom: 15px;
-  border-left: 6px solid #007bff;
-  border-radius: 6px;
-}
+        .project {
+            margin-bottom: 15px;
+        }
 
-button {
-  padding: 12px 25px;
-  background: linear-gradient(to right, #36d1dc, #5b86e5);
-  color: white;
-  border: none;
-  border-radius: 25px;
-  font-size: 16px;
-  cursor: pointer;
-}
+        button {
+            padding: 10px 15px;
+            background: #1e3c72;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+        }
 
-button:hover {
-  opacity: 0.9;
-}
-
-footer {
-  background: #222;
-  color: white;
-  text-align: center;
-  padding: 15px;
-}
-</style>
+        footer {
+            text-align: center;
+            background: #1e3c72;
+            color: white;
+            padding: 15px;
+        }
+    </style>
 </head>
-
 <body>
 
-<header>
-  <h1>Mohd Zahid</h1>
-  <p>Portfolio using HTML, CSS & JavaScript</p>
+    <!-- Header -->
+    <header>
+        <h1>Mohd Zahid</h1>
+        <p>Frontend / Web Developer</p>
+        <button onclick="showMessage()">Click Me</button>
+    </header>
 
-  <!-- PHOTO OPTION -->
-  <img src="jpg.z.jpg" alt="My Photo" class="profile-pic">
-  
-  <!-- Replace photo.jpg with your photo file -->
-</header>
+    <!-- About -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+            I am a beginner web developer with knowledge of HTML, CSS, and JavaScript.
+            I enjoy building simple and clean web projects.
+        </p>
+    </section>
 
-<section>
-  <h2>About Me</h2>
-  <p>
-    I am a student of Full Stack Web Development.
-    This colorful portfolio is created using HTML, CSS and JavaScript.
-  </p>
-</section>
+    <!-- Skills -->
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>Git & GitHub</span>
+        </div>
+    </section>
 
-<section>
-  <h2>Technologies Used</h2>
+    <!-- Projects -->
+    <section>
+        <h2>Projects</h2>
 
-  <div class="tech-box">
-    <h3>HTML</h3>
-    <p>Used for structuring the web pages and content.</p>
-  </div>
+        <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio using HTML, CSS, and JavaScript.</p>
+        </div>
 
-  <div class="tech-box">
-    <h3>CSS</h3>
-    <p>Used for colorful design, layout, fonts and responsiveness.</p>
-  </div>
+        <div class="project">
+            <h3>Login Page</h3>
+            <p>Simple login validation using JavaScript.</p>
+        </div>
 
-  <div class="tech-box">
-    <h3>JavaScript</h3>
-    <p>Used for user interaction through button click events.</p>
-  </div>
-</section>
+        <div class="project">
+            <h3>Calculator</h3>
+            <p>Basic calculator using JavaScript.</p>
+        </div>
+        <div class="project">
+          <h3>To-Do List App</h3>
+          <p>Using HTML and CSS.</p>
+        </div>
+    </section>
 
-<section>
-  <h2>JavaScript Interaction</h2>
-  <p>Click the button to see JavaScript in action:</p>
-  <button onclick="showMessage()">Click Me</button>
-</section>
+    <!-- Education -->
+    <section>
+        <h2>Education</h2>
+        <p>
+           Bachelor of technology(BTECH)<br>
+           Khwaja Moinuddin Chishti Language University Lucknow<br>
+           2023-2027
+        </p>
+    </section>
 
-<footer>
-  <p>© 2025 Portfolio Project</p>
-</footer>
+    <!-- Contact -->
+    <section>
+        <h2>Contact</h2>
+        <p>Email:shiekhmohdzahid@gmail.com</p>
+        <p>GitHub: github.com/@MohdZahid786-py</p>
+        <p>LinkedIn: https://www.linkedin.com/in/mohd-zahid-31299928b</p>
+    </section>
 
-<!-- ===== JavaScript ===== -->
-<script>
-function showMessage() {
-  alert("Welcome! This colorful portfolio uses HTML, CSS and JavaScript.");
-}
-</script>
+    <!-- Footer -->
+    <footer>
+        <p id="year"></p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showMessage() {
+            alert("Thank you for visiting my portfolio!");
+        }
+
+        // Auto current year
+        document.getElementById("year").innerText =
+            "© " + new Date().getFullYear() + " Mohd Zahid | Portfolio";
+    </script>
 
 </body>
 </html>
