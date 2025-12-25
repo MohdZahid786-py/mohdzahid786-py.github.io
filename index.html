@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Colorful Portfolio</title>
+
+<style>
+/* ===== CSS ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+ 
+}
+
+header {
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: yellowgreen;
+  padding: 30px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 70px;
+  height: 90px;
+  border-radius: 30%;
+  
+  object-fit:cover;
+  margin-top: 7px;
+}
+
+section {
+  background:white;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: yellowgreen;
+}
+
+.tech-box {
+  background:whitesmoke;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 6px solid #007bff;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px 25px;
+  background: linear-gradient(to right, #36d1dc, #5b86e5);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Mohd Zahid</h1>
+  <p>Portfolio using HTML, CSS & JavaScript</p>
+
+  <!-- PHOTO OPTION -->
+  <img src="jpg.z.jpg" alt="My Photo" class="profile-pic">
+  
+  <!-- Replace photo.jpg with your photo file -->
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a student of Full Stack Web Development.
+    This colorful portfolio is created using HTML, CSS and JavaScript.
+  </p>
+</section>
+
+<section>
+  <h2>Technologies Used</h2>
+
+  <div class="tech-box">
+    <h3>HTML</h3>
+    <p>Used for structuring the web pages and content.</p>
+  </div>
+
+  <div class="tech-box">
+    <h3>CSS</h3>
+    <p>Used for colorful design, layout, fonts and responsiveness.</p>
+  </div>
+
+  <div class="tech-box">
+    <h3>JavaScript</h3>
+    <p>Used for user interaction through button click events.</p>
+  </div>
+</section>
+
+<section>
+  <h2>JavaScript Interaction</h2>
+  <p>Click the button to see JavaScript in action:</p>
+  <button onclick="showMessage()">Click Me</button>
+</section>
+
+<footer>
+  <p>© 2025 Portfolio Project</p>
+</footer>
+
+<!-- ===== JavaScript ===== -->
+<script>
+function showMessage() {
+  alert("Welcome! This colorful portfolio uses HTML, CSS and JavaScript.");
+}
+</script>
+
+</body>
+</html>
